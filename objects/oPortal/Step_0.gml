@@ -6,7 +6,7 @@ if(inventario >= objetivo){
 
 if(lvlUP){
     global.level += 1;
-    global.raio += 50;
+    global.raio += 100;
     var _chance = irandom(9);
     if(_chance == 2){
         room_width += 10;
@@ -14,6 +14,11 @@ if(lvlUP){
     }
     Controller.lvlUP = true;
     lvlUP = false;
+}
+
+
+if(raioVisual < global.raio){
+    raioVisual = lerp(raioVisual, global.raio, .1)
 }
 
 var _colisao = collision_circle(x, y - sprite_height / 2, global.raio, oPlayer, true, true);

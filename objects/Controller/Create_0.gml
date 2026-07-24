@@ -3,9 +3,10 @@ centerX = room_width / 2;
 centerY = room_height / 2;
 
 instance_create_layer(centerX, centerY, "Instances", oPlayer);
-instance_create_layer(0, 0, "Controllers", oCamera);
+instance_create_layer(centerX - 100, centerY - 50, "Controllers", oCamera);
 
 instance_create_layer(centerX, centerY, "Instances", oPortal);
+
 
 function reset(_target){
     instance_destroy(oPlayer);
@@ -20,3 +21,4 @@ global.gameTimer = time_source_create(time_source_game, 10, time_source_units_se
 time_source_start(global.gameTimer);
 
 lvlUP = false;
+npc = noone;

@@ -6,3 +6,26 @@ function SpawnItem(){
     var _yFinal = _len * dsin(_dir);
     instance_create_layer((x + _xFinal), (y + _yFinal), "Instances", oItem);
 }
+
+function Dialogue() constructor {
+    
+    _dialogs = [];
+    
+    function add(_spr, _msg){
+        array_push(_dialogs, {
+            sprite: _spr,
+            message: _msg,
+        });
+    }
+    
+    function pop(){
+        var _t = array_first(_dialogs);
+        array_delete(_dialogs, 0, 1);
+        
+        return _t;
+    }
+    
+    function count(){
+        return array_length(_dialogs);
+    }
+}
