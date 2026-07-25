@@ -1,3 +1,5 @@
+// Eventos específicos envolvendo o level
+
 if(lvlUP){
     lvlUP = false;
     switch (global.level) {
@@ -8,6 +10,8 @@ if(lvlUP){
             }
             break;
         case 2:
+            global.aumento = 25;
+            SpawnItem(5);
             with (npc) {
             	texto = ["texto do nivel 2!", "DX"]
             }

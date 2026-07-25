@@ -1,7 +1,6 @@
 draw_self();
 draw_set_font(fntDialogo);
 
-
 var _tecla = "E";
 var _clique = keyboard_check_pressed(ord(_tecla)) || mouse_check_button_pressed(mb_left);
 

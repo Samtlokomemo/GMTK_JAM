@@ -32,10 +32,10 @@
   "resourceType":"GMRoom",
   "resourceVersion":"2.0",
   "roomSettings":{
-    "Height":2000,
+    "Height":5000,
     "inheritRoomSettings":false,
     "persistent":false,
-    "Width":2000,
+    "Width":5000,
   },
   "sequenceId":null,
   "views":[

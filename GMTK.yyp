@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Controladores","folderPath":"folders/Controladores.yy","name":"Controladores","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Indicador","folderPath":"folders/Controladores/Indicador.yy","name":"Indicador","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Dialogos","folderPath":"folders/Dialogos.yy","name":"Dialogos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Itens","folderPath":"folders/Itens.yy","name":"Itens","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"NPC","folderPath":"folders/NPC.yy","name":"NPC","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -33,6 +34,7 @@
     {"id":{"name":"fonte","path":"fonts/fonte/fonte.yy",},},
     {"id":{"name":"Controller","path":"objects/Controller/Controller.yy",},},
     {"id":{"name":"oCamera","path":"objects/oCamera/oCamera.yy",},},
+    {"id":{"name":"oIndicador","path":"objects/oIndicador/oIndicador.yy",},},
     {"id":{"name":"oItem","path":"objects/oItem/oItem.yy",},},
     {"id":{"name":"oNPC","path":"objects/oNPC/oNPC.yy",},},
     {"id":{"name":"oNPCShopping","path":"objects/oNPCShopping/oNPCShopping.yy",},},
@@ -43,6 +45,7 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Scripts","path":"scripts/Scripts/Scripts.yy",},},
     {"id":{"name":"sBg","path":"sprites/sBg/sBg.yy",},},
+    {"id":{"name":"sIndicaodr","path":"sprites/sIndicaodr/sIndicaodr.yy",},},
     {"id":{"name":"sItem","path":"sprites/sItem/sItem.yy",},},
     {"id":{"name":"sNPC","path":"sprites/sNPC/sNPC.yy",},},
     {"id":{"name":"sNPCPortrait","path":"sprites/sNPCPortrait/sNPCPortrait.yy",},},

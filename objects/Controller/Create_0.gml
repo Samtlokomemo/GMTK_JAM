@@ -16,6 +16,8 @@ function reset(_target){
 
 global.level = 0;
 
+global.aumento = 100;
+
 // TIMER  E SAFE AREA
 global.gameTimer = time_source_create(time_source_game, 10, time_source_units_seconds, reset, [oPortal], -1);
 time_source_start(global.gameTimer);

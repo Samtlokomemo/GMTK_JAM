@@ -1,3 +1,4 @@
+image_blend = c_red;
 for (var i = 0; i < array_length(mochila); i++) {
 	if mochila[i] != undefined{
         var _xx = x + irandom_range(50, -50);

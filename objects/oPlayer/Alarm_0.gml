@@ -1,1 +1,0 @@
-array_shift(mochila);

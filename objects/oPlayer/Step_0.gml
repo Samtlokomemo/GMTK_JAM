@@ -1,3 +1,10 @@
+if(abs(amplitude) > .1){
+    amplitude*=decaimento;
+    angulo+=velocidade;
+    image_xscale = SpawnAnimation(1, amplitude, angulo);
+    image_yscale = SpawnAnimation(1, amplitude, angulo);
+}
+
 switch (state) {
 	case STATES.FREE:
         var _up     = keyboard_check(ord("W"));
@@ -16,16 +23,55 @@ switch (state) {
             image_xscale = 1;
         }
         
-        hspd = lengthdir_x(spd * _moving, _dir);
-        x+=hspd;
+        moveX = lengthdir_x(spd * _moving, _dir);
+        hspd = lerp(hspd, moveX, acc);
         
-        vspd = lengthdir_y(spd * _moving, _dir);
-        y+=vspd;
+        
+        moveY = lengthdir_y(spd * _moving, _dir);
+        vspd = lerp(vspd, moveY, acc);
+        
+        if(place_meeting(x, y, oPortal) and keyboard_check_pressed(vk_space) and array_length(mochila) > 0){
+            deployTime = 30;
+            state = STATES.DEPLOY;
+            
+        }
         break;
     case STATES.TALKING:
-        
+        vspd = lerp(vspd, 0, dcc);
+        hspd = lerp(hspd, 0, dcc);
+        break;
+    case STATES.DEPLOY:
+        vspd = lerp(vspd, 0, dcc);
+        hspd = lerp(hspd, 0, dcc);
+        deployTime--;
+        if(deployTime <= 0){
+           deployTime = 30;
+           array_shift(mochila);
+           if(array_length(mochila) == 0){
+               with (oItem) { 
+                   instance_create_layer(oPlayer.x, oPlayer.y, "Controllers", oIndicador, {meuItem: id});
+               }
+               state = STATES.FREE; 
+               SpawnItem(2);
+           }
+           oPortal.inventario+=1;
+        }
+        if keyboard_check_pressed(vk_space){
+            state = STATES.FREE;
+        }
         break;
     case STATES.SHOPPING:
         
         break;
+}
+
+x += hspd;
+y += vspd;
+
+if (array_length(historico_pos) == 0 or x != historico_pos[0].px or y != historico_pos[0].py){
+    array_insert(historico_pos, 0, { px: x, py: y });
+    
+    if (array_length(historico_pos) > 60) {
+        array_pop(historico_pos);
+    }
 }

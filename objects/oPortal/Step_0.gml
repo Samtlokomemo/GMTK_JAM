@@ -6,12 +6,8 @@ if(inventario >= objetivo){
 
 if(lvlUP){
     global.level += 1;
-    global.raio += 100;
-    var _chance = irandom(9);
-    if(_chance == 2){
-        room_width += 10;
-        room_height += 10;
-    }
+    global.raio += global.aumento;
+    SpawnItem(irandom(4));
     Controller.lvlUP = true;
     lvlUP = false;
 }
