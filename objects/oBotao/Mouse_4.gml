@@ -1,0 +1,1 @@
+global.gameState = GAMESTATES.PLAY;

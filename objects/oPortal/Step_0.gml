@@ -1,3 +1,5 @@
+if(global.gameState != GAMESTATES.PLAY) exit;
+
 if(inventario >= objetivo){
     inventario -= objetivo;
     objetivo*=2;

@@ -21,6 +21,8 @@ dcc = .1;
 mochila = [];
 maxCap = 3;
 deployTime = 30;
+maxDeployTime = deployTime;
+textoDeploy = false;
 
 state = STATES.FREE;
 

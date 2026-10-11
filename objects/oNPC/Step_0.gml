@@ -1,3 +1,5 @@
+if(global.gameState != GAMESTATES.PLAY) exit;
+
 if(abs(amplitude) > .1){
     amplitude*=decaimento;
     angulo+=velocidade;

@@ -1,3 +1,5 @@
+if(global.gameState != GAMESTATES.PLAY) exit;
+
 if(lifeTimer > 0 and instance_exists(meuItem)){
     lifeTimer--;
     image_angle = point_direction(oPlayer.x, oPlayer.y, meuItem.x, meuItem.y);

@@ -1,0 +1,42 @@
+{
+  "$GMRoomUI":"",
+  "%Name":"RoomUI",
+  "children":[
+    {"$GMRUILayer":"v1","%Name":"MENU","alignItems":2,"children":[],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"MENU","nodeColour":4294107720,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+    {"$GMRUILayer":"v1","%Name":"SHOP","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"Loja","alignItems":1,"children":[
+            {"$GMRFlexPanel":"","%Name":"Titulo","alignItems":1,"children":[
+                {"$GMRTextItem":"v3","%Name":"text_6625FE58","alignment":257,"charSpacing":0.0,"colour":4294934448,"flexProperties":{"$InstanceFlexProps":"v1","anchor":1,"resourceType":"InstanceFlexProps",},"fontId":{"name":"fntDialogo","path":"fonts/fntDialogo/fntDialogo.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_6625FE58","origin":1,"paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":4.0,"scaleY":4.0,"text":"bio shop 2","wrap":false,"x":0.0,"y":0.0,},
+                {"$GMRInstance":"v4","%Name":"inst_7C0445E1","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":2,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7C0445E1","objectId":{"name":"oBotao","path":"objects/oBotao/oBotao.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":-64.0,"y":0.0,},
+              ],"flexDirection":2,"height":{"unit":2,"value":15.0,},"justifyContent":4,"name":"Titulo","nodeColour":4282970837,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":100.0,},},
+            {"$GMRFlexPanel":"","%Name":"Botoes","alignItems":1,"children":[
+                {"$GMRFlexPanel":"","%Name":"VaciloDeCarga","alignItems":2,"children":[
+                    {"$GMRInstance":"v4","%Name":"inst_165F031C","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_165F031C","objectId":{"name":"oBotaoLoja","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"properties":[
+                        {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"oBotaoLoja","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"propertyId":{"name":"compra","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"Vacilo de carga\"",},
+                      ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":8.0,},
+                  ],"flexDirection":0,"height":{"unit":3,"value":16.0,},"justifyContent":1,"name":"VaciloDeCarga","nodeColour":4282940146,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":16.0,},},
+                {"$GMRFlexPanel":"","%Name":"DilatacaoTemporal","alignItems":2,"children":[
+                    {"$GMRInstance":"v4","%Name":"inst_3202032C","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3202032C","objectId":{"name":"oBotaoLoja","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"properties":[
+                        {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"oBotaoLoja","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"propertyId":{"name":"compra","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"Dilatação temporal\"",},
+                      ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":8.0,},
+                  ],"flexDirection":0,"height":{"unit":3,"value":16.0,},"justifyContent":1,"name":"DilatacaoTemporal","nodeColour":4282940146,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":16.0,},},
+                {"$GMRFlexPanel":"","%Name":"Ima","alignItems":4,"children":[
+                    {"$GMRInstance":"v4","%Name":"inst_E49C317","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_E49C317","objectId":{"name":"oBotaoLoja","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"properties":[
+                        {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"oBotaoLoja","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"propertyId":{"name":"compra","path":"objects/oBotaoLoja/oBotaoLoja.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"\"ima\"",},
+                      ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":8.0,},
+                  ],"flexDirection":0,"height":{"unit":3,"value":16.0,},"justifyContent":5,"name":"Ima","nodeColour":4282940146,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":16.0,},},
+              ],"flexDirection":2,"height":{"unit":2,"value":50.0,},"justifyContent":5,"name":"Botoes","nodeColour":4294068445,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":100.0,},},
+          ],"flexDirection":0,"height":{"unit":1,"value":660.0,},"justifyContent":0,"name":"Loja","nodeColour":4294068383,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":1220.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"SHOP","nodeColour":4282962162,"paddingBottom":{"unit":1,"value":30.0,},"paddingLeft":{"unit":1,"value":30.0,},"paddingRight":{"unit":1,"value":30.0,},"paddingTop":{"unit":1,"value":30.0,},"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+  ],
+  "locked":false,
+  "name":"RoomUI",
+  "parent":{
+    "name":"GMTK",
+    "path":"GMTK.yyp",
+  },
+  "resourceType":"GMRoomUI",
+  "resourceVersion":"2.0",
+  "viewspaceChildren":[],
+  "visible":true,
+}
